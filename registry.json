@@ -828,6 +828,12 @@
       "id": "voice-input",
       "repository": "hayou2002/hana-voice-input",
       "publisher": "hayou2002"
+    },
+    {
+      "kind": "app",
+      "id": "voice-reader",
+      "repository": "hayou2002/hana-voice-reader",
+      "publisher": "hayou2002"
     }
   ]
 }
