@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@1e60f620b9541d16bece96c5465dc8ee9832be0b # v4.0.3
         with:
-          node-version: "24.15.0"
+          node-version: "26.13.1"
       - name: Read candidate registry and approvals as data
         working-directory: trusted
         env:
@@ -76,7 +76,7 @@ jobs:
         run: echo "base_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@1e60f620b9541d16bece96c5465dc8ee9832be0b # v4.0.3
         with:
-          node-version: "24.15.0"
+          node-version: "26.13.1"
       - name: Synchronize approved releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

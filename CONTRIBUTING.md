@@ -98,7 +98,7 @@ Fork 本仓库，同一个 PR 修改两个文件，保留现有条目。
 
 ### 4. 检查、审核与上架
 
-可在市场仓库使用 Node.js 24.15.0 或兼容的 Node 24 运行只读检查，无需安装依赖：
+可在市场仓库使用 Node.js 26.13.1 或兼容的 Node 26 运行只读检查，无需安装依赖：
 
 ```bash
 # 下载 approvals.json 中登记的安装包，核对 SHA-256、身份和版本。
@@ -221,7 +221,7 @@ Maintainers can see the images in the PR body; GitHub's PR list does not automat
 
 ### 4. Validate and wait for review
 
-With Node.js 24.15.0 or a compatible Node 24 release, run this read-only check from the market repository. No dependency installation is required:
+With Node.js 26.13.1 or a compatible Node 26 release, run this read-only check from the market repository. No dependency installation is required:
 
 ```bash
 # Download the packages recorded in approvals.json and verify SHA-256, identity, and version.

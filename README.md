@@ -83,7 +83,7 @@ only the Global catalog.
 
 ## Local checks
 
-Use Node.js 24.15.0 or a compatible Node 24 release. The synchronizer is bundled
+Use Node.js 26.13.1 or a compatible Node 26 release. The synchronizer is bundled
 with its dependencies; no npm install or Hana checkout is required here.
 
 ```bash
