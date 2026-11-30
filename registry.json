@@ -833,7 +833,7 @@
       "kind": "app",
       "id": "command-lens",
       "repository": "TaugXn/CommandLens",
-      "publisher": "CommandLens"
+      "publisher": "TaugXn"
     }
   ]
 }
