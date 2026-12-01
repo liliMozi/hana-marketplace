@@ -840,6 +840,18 @@
       "id": "hana-yunmusic",
       "repository": "EKIRA-EK/hana-yunmusic",
       "publisher": "异羽"
+    },
+    {
+      "kind": "app",
+      "id": "drawai-hana",
+      "repository": "Elysia07291207/drawai-hana",
+      "publisher": "Elysia07291207"
+    },
+    {
+      "kind": "skill",
+      "id": "drawai-canvas-workflow",
+      "repository": "Elysia07291207/drawai-hana",
+      "publisher": "Elysia07291207"
     }
   ]
 }
