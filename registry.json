@@ -834,6 +834,12 @@
       "id": "command-lens",
       "repository": "TaugXn/CommandLens",
       "publisher": "TaugXn"
+    },
+    {
+      "kind": "app",
+      "id": "hana-yunmusic",
+      "repository": "EKIRA-EK/hana-yunmusic",
+      "publisher": "异羽"
     }
   ]
 }
