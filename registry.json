@@ -852,6 +852,12 @@
       "id": "drawai-canvas-workflow",
       "repository": "Elysia07291207/drawai-hana",
       "publisher": "Elysia07291207"
+    },
+    {
+      "kind": "app",
+      "id": "hana-lsp",
+      "repository": "liliMozi/hana-lsp",
+      "publisher": "liliMozi"
     }
   ]
 }
