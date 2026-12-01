@@ -988,6 +988,13 @@
       "tag": "v0.3.21",
       "sha256": "dcaa209c4eb073ce05b0ce5c721c790e8c35f8a7cc283c59db7f7eefae970631",
       "readme": "# DrawAI 画布出片工作流\n\n用 DrawAI 画布 App 把想法做成动效视频的完整工作流。\n\n## 主路径\n\n建画布与视频节点 → 选整片风格 → 写分镜表 → 落 Remotion 工程 → 抽帧定调 → 分段渲染/帧检/导出。\n\n## 四条硬经验\n\n- 判「这段动没动」看 energy（整镜动能量、低动帧占比），不看覆盖率——覆盖率只证明画面里有东西。\n- 节奏预算提前算：4K 约 2 秒/帧，5 分钟 = 9000 帧 ≈ 5 小时。先用 1080p 出节奏，定稿再 4K。\n- 规格上限 4096 / 60fps / 300 秒，超了静默钳位不报错，只能渲完量尺寸发现。\n- 同一工程不能同时渲两次：临时目录和输出文件名共用，会互相踩。\n\n## 已知边界\n\nTTS 默认合成器在本机不可用时回退 SAPI；色彩三标签需后期补；一条片子只能挂一种整片风格；视频参考只到两帧快照、不是运动分析。\n"
+    },
+    {
+      "kind": "app",
+      "id": "hana-lsp",
+      "tag": "v0.1.0",
+      "sha256": "34388f1a8fad45b8dc3b72cee93f3a910cbbc4ce01771805637f7788563103d8",
+      "readme": "# LSP\n\nLSP 把本机的语言服务接入 Hana。Agent 编辑或写入代码后，Hana 会在工具结果末尾显示本次新增的错误和警告。Agent 也可以用只读的 `lsp` 工具查定义、引用、类型信息、文件或工作区符号、实现及调用关系。App 不会重命名符号或修改代码。\n\n## 安装与使用\n\n1. **确认 Hana 版本。** 需要 Hana `1.6.7` 或更高版本。\n2. **安装并授权。** LSP 在 Hana 市场上架后，可从市场安装。权限可按需授予：不允许接收写入内容，就没有写入后的诊断；不允许读文件，`lsp` 工具就不能用。\n3. **选择 Agent。** 可以在各 Agent 的设置中单独关闭 LSP；关闭后，该 Agent 的会话没有 `lsp` 工具，也没有编辑后的诊断。\n4. **安装需要的语言服务。** 打开「设置 → LSP」查看状态。复制缺失项的安装命令，自己在终端运行，再回设置点「重新检测」。App 不会替你安装，也不会把安装命令发给 Agent。\n5. **添加其他语言。** 在「设置 → LSP → 语言服务配置」粘贴 Claude Code `.lsp.json` 格式的 JSON。同名配置会替换内置配置。自定义后缀不在 App 的诊断声明中时，只能用 `lsp` 工具，不会触发编辑后的诊断。\n6. **管理安装提醒。** 汇总提醒只出现一次，缺失语言的按需提醒每种语言只出现一次。可以点「不再提醒」，或在设置中关闭「提醒我安装语言服务」。\n\n## 内置支持的语言\n\n只需安装你使用的语言服务。Hana 必须能在本机 PATH 找到相应程序。\n\n| 语言 | 语言服务 | 安装命令 |\n| --- | --- | --- |\n| TypeScript / JavaScript | `typescript-language-server` | `npm install -g typescript-language-server typescript` |\n| Python | `pyright-langserver` | `npm install -g pyright` |\n| Rust | `rust-analyzer` | `rustup component add rust-analyzer` |\n| Go | `gopls` | `go install golang.org/x/tools/gopls@latest` |\n| JSON / JSONC | `vscode-json-language-server` | `npm install -g vscode-langservers-extracted` |\n| CSS / SCSS / Less | `vscode-css-language-server` | `npm install -g vscode-langservers-extracted` |\n\n## 能力说明\n\n| 能力 | 用途 |\n| --- | --- |\n| `app/diagnostics.provide` | 接收 Hana 交给 App 的写入内容，计算编辑后的诊断。 |\n| `app/process.spawn` | 查找并启动本机语言服务。语言服务是你安装的本机程序，不受 App 的权限约束。 |\n| `app/tools.expose-to-model` | 把只读 `lsp` 工具提供给 Agent。 |\n| `app/resources.read` | 让 `lsp` 工具读取目标文件和结果位置的源码。 |\n| `app/ui.clipboard-write` | 点击「复制」时将安装命令写入剪贴板。 |\n\nApp 不申请联网或写文件权限。\n\n## 已知限制\n\n- **Windows 未验证。** 在 macOS 和 Linux 上，App 经 `/usr/bin/env` 启动语言服务，让用 Node 编写的语言服务（如 `typescript-language-server`、`pyright-langserver`）和原生程序一样以你的权限运行。Windows 上没有这一步，Node 编写的语言服务可能无法启动。\n- **自定义后缀不触发编辑后诊断。** 不在 App 诊断声明里的后缀，只能用 `lsp` 工具查询。\n\n## 从源码构建\n\n将 Hana 应用中随 `hana-app-creator` 提供的 SDK 归档放到 `vendor/hana-app-sdk.tgz` 后执行：\n\n```bash\nnpm install && npm run pack\n```\n"
     }
   ]
 }
