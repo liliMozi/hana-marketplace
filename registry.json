@@ -858,6 +858,12 @@
       "id": "hana-lsp",
       "repository": "liliMozi/hana-lsp",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "recipe-studio",
+      "repository": "hayou2002/hana-recipe-studio",
+      "publisher": "hayou2002"
     }
   ]
 }
