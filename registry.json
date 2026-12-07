@@ -858,6 +858,12 @@
       "id": "hana-lsp",
       "repository": "liliMozi/hana-lsp",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "voice-reader",
+      "repository": "hayou2002/hana-voice-reader",
+      "publisher": "hayou2002"
     }
   ]
 }
