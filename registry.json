@@ -858,6 +858,12 @@
       "id": "hana-lsp",
       "repository": "liliMozi/hana-lsp",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "hana-card-groups",
+      "repository": "hayou2002/hana-card-groups",
+      "publisher": "hayou2002"
     }
   ]
 }
