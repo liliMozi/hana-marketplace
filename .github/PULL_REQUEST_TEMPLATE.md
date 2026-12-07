@@ -57,3 +57,4 @@
 - [ ] `approvals.json` 中的 tag 指向该 Release，sha256 照抄自条目 JSON 的 `archive.sha256`。 / The tag in `approvals.json` names that Release, and sha256 is copied from `archive.sha256` in the entry JSON.
 - [ ] 未手动编辑生成的 `index.v2.json`。 / I did not edit the generated `index.v2.json`.
 - [ ] 已填写审阅材料，不适用或未测试的部分已注明，图片已检查敏感信息。 / I completed the review materials, marked inapplicable or untested areas, and checked images for sensitive information.
+- [ ] （可选）已对照 [skills/market-self-check/SKILL.md](skills/market-self-check/SKILL.md) 完成投稿前自检。 / (Optional) Ran the pre-submission self-check in [skills/market-self-check/SKILL.md](skills/market-self-check/SKILL.md).

@@ -14,6 +14,10 @@ guide: packaging, stable Releases, enrollment PRs, review, updates, and troubles
 
 投稿前请阅读[中英双语贡献指南](CONTRIBUTING.md)。本仓库收录发布登记，不接收安装包或扩展源码的直接上传。
 
+Before opening a PR, you (or your coding agent) can run the public pre-submission
+self-check skill at [skills/market-self-check/SKILL.md](skills/market-self-check/SKILL.md).
+提交 PR 前，也可使用公开自检清单 [skills/market-self-check/SKILL.md](skills/market-self-check/SKILL.md) 提前排查打包、权限、安全与文档问题。
+
 ## Enroll an App release
 
 1. Upload both the packer-produced `.entry.json` and its matching `.zip` to a

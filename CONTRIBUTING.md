@@ -98,6 +98,8 @@ Fork 本仓库，同一个 PR 修改两个文件，保留现有条目。
 
 ### 4. 检查、审核与上架
 
+提交 PR 前，建议先对照公开自检清单 [skills/market-self-check/SKILL.md](skills/market-self-check/SKILL.md)（可直接交由你的 Coding Agent 执行）排查打包产物、宿主边界、工程安全、权限最小化与第三方许可问题。
+
 可在市场仓库使用 Node.js 26.13.1 或兼容的 Node 26 运行只读检查，无需安装依赖：
 
 ```bash
@@ -220,6 +222,8 @@ Drag icons and screenshots into GitHub's PR body editor, or embed accessible ima
 Maintainers can see the images in the PR body; GitHub's PR list does not automatically display App icons as submission thumbnails. These are author-provided review materials, not automatically generated or independently verified reports. Mark untested or inapplicable areas honestly. The template does not add automated admission checks.
 
 ### 4. Validate and wait for review
+
+Before opening a PR, you (or your coding agent) can run the public pre-submission self-check checklist in [skills/market-self-check/SKILL.md](skills/market-self-check/SKILL.md) to catch common packaging, host-boundary, security, permission, and third-party license issues early.
 
 With Node.js 26.13.1 or a compatible Node 26 release, run this read-only check from the market repository. No dependency installation is required:
 
