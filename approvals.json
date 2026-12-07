@@ -269,13 +269,6 @@
     },
     {
       "kind": "connector",
-      "id": "figma",
-      "tag": "v2026.10.10",
-      "sha256": "0d3e7b731d745f7389ea36be7b98ac1daa7985cfdf554d4516c9e4a9b125b8af",
-      "readme": "# Hana Connectors\n\nPrebuilt connector packages for the Hana market. Each package points Hana at a\nservice's own official remote MCP server; this repository ships no server code\nand no credentials.\n\n## What is here\n\n- `catalog.json` — the curated list: id, name, endpoint, auth style, icon and a\n  one-line description. `pending` holds entries not published yet.\n- `icons/` — each service's own icon, rendered to 256px. `icons/SOURCES.json`\n  records where every icon came from.\n- `packages/<id>/connector.json` — generated packages.\n- `scripts/fetch-icons.mjs` — fetches icons from the services' own sites.\n- `scripts/build.mjs` — probes every endpoint and packs it.\n\n## Build\n\nBoth scripts need a Hana checkout, whose packer and OAuth discovery they reuse.\n\n```bash\nnode scripts/fetch-icons.mjs --hana <path-to-hana>\nnode scripts/build.mjs --hana <path-to-hana> --tag <release-tag>\n```\n\n`build.mjs` sends one MCP `initialize` request to each endpoint and, when the\nserver asks for authorization, runs Hana's own OAuth discovery. An entry is\npacked only when the probe agrees with its declared auth style:\n\n| `auth` | Probe must show | In Hana |\n| --- | --- | --- |\n| `none` | the server answers without credentials | works after install |\n| `oauth` | OAuth with dynamic client registration | one-click sign-in |\n| `bearer` | the endpoint is reachable | the detail page asks for the declared key |\n\nResults go to `reports/probe.json`. Packages, entry files and the records for\nthe market repository go to `dist/`.\n\nA probe shows that a server is online and how it authenticates. It does not\nprove that sign-in or a key works end to end; try a connector before relying\non it.\n\n## Publishing\n\nUpload `dist/*.zip` and `dist/*.entry.json` to a stable GitHub Release, then\nadd the records in `dist/market-records.json` to the market repository's\n`registry.json` and `approvals.json` with the release tag.\n\n## Trademarks\n\nService names and icons belong to their owners and are used only to identify\nthe service a connector reaches. These packages are not published or endorsed\nby those services.\n"
-    },
-    {
-      "kind": "connector",
       "id": "paypal",
       "tag": "v2026.10.10",
       "sha256": "e57233f97bf039504be3e06d63349274cfc26adaddf5b8323d67c4eb4c0d5e0d",

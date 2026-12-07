@@ -231,12 +231,6 @@
     },
     {
       "kind": "connector",
-      "id": "figma",
-      "repository": "liliMozi/hana-connectors",
-      "publisher": "liliMozi"
-    },
-    {
-      "kind": "connector",
       "id": "paypal",
       "repository": "liliMozi/hana-connectors",
       "publisher": "liliMozi"
