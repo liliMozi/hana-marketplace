@@ -852,6 +852,12 @@
       "id": "hana-lsp",
       "repository": "liliMozi/hana-lsp",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "recipe",
+      "id": "progress-board",
+      "repository": "liliMozi/progress-board",
+      "publisher": "liliMozi"
     }
   ]
 }
