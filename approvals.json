@@ -995,6 +995,13 @@
       "tag": "recipe-2026-12-06",
       "sha256": "66a531ddeef0c8ef1ba5029ea500f4a5d7172a913a65506a9421801aa17f5769",
       "readme": "# Progress Board\n\n把一件持续多天的工作汇成一页看板，回答三个问题：现在要我做什么，各件事做到哪了，最近发生了什么。\n\n## 卡片内容\n\n- **顶部数字**：等你、排队、最近合入、在动的线。\n- **等你的**：只放要你动手或拍板的事，是卡上最醒目的一块。\n- **队列**：接下来依次要做的事。\n- **各条线**：并行推进的几条线，每条一行节点进度，自动标出“现在”这一步。\n- **停着的**、**最近合入**、**汇报**：汇报可以翻页，默认显示最新一篇。\n\n## 使用\n\n安装后不需要记命令。你要看进度、要一张进度看板、问“现在做到哪了”时，Agent 会铸出这张卡；之后要更新，Agent 推送整份新数据，你点卡片标题行的「刷新」就能看到最新进度。\n\n界面文字支持中文和英文；钉住或单独窗口时铺满窗口。\n\n## 权限与网络\n\n卡片不写自己的状态，不发事件，不声明工具绑定，不会弹出授权请求；卡片禁止网络连接，所有文本按纯文本显示。\n\n---\n\nA one-page board for work that runs over several days: what is waiting on you, how far each workstream has got, and what happened recently. The Agent mints the card when you ask for progress, then pushes updates that show when you click **Refresh**. Chinese and English interface text. No authorization prompts and no network access.\n"
+    },
+    {
+      "kind": "app",
+      "id": "recipe-studio",
+      "tag": "v0.0.2",
+      "sha256": "805de2c4fa9c4c29bcfc5f559749671df7793ae1737cf20995dda1b3ef8c96f4",
+      "readme": "# 配方工坊（Recipe Studio）\n\n把 Hana 的配方库变成一整页可预览、可整理、可收藏、可引用的设计资产面板。\n\n## 功能\n\n- **可视化**：读取 `~/.hanako/recipes` 下每个配方包的 `SKILL.md` 与 `assets/*.card.html`，内联 CSS、JS 与图片，生成缩略预览，并标出缺素材、空预览与未替换占位符。\n- **整理**：先按本地规则补分类、标签与简介，再用当前可用模型补中文名称与说明。\n- **选配**：`recommend_recipes` 按任务描述打分，返回候选配方、选择理由、次选与排除项。\n- **引用**：多选配方后复制 Markdown 参考清单，包含模板路径、必填字段与 `@recipe:<id>` 标记。\n- **结构型配方**：支持模块图、依赖图、数据流、时序图、ER 图与部署拓扑等 `recipe-type: structure` 模板。\n- **批量管理**：批量收藏、移动分类、修复预览或复制引用。\n\n## 安装\n\n1. 下载 `app-recipe-studio-X.Y.Z.zip`。\n2. 在 Hana 扩展安装入口导入。\n3. 从「卡片中心 → 应用」或左侧「配方工坊」打开面板。\n\n## 权限\n\n`app/models.infer`、`app/process.spawn`、`app/tools.expose-to-model`、`app/ui.clipboard-write`。\n\n## 数据与边界\n\n- 配方目录只读；收藏与整理只写入 `app-data/recipe-studio`。\n- 无网络访问，不连接外部服务。\n- 「万物转配方」工作流由独立技能包 `recipe-flow` 提供，App 包不携带 `skills/`，以便在 Windows 上正常覆盖更新。"
     }
   ]
 }
