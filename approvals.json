@@ -1002,6 +1002,13 @@
       "tag": "skill-2026-12-08",
       "sha256": "62f72cc3dd3cb042a017164ab0d9de5eb6dd05d10123650ca617c83fe5f8b157",
       "readme": "# pstack for Hana\n\n[pstack](https://github.com/cursor/plugins/tree/main/pstack) 的 **非官方** [HanaAgent](https://github.com/liliMozi/openhanako) 移植，把整套内容装成一个 Skill。pstack 由 Lauren Tan（[poteto](https://x.com/poteto)）编写，MIT 许可。本项目与 Lauren Tan、Cursor、xAI 没有关联，也未获其背书。\n\n## 这是什么\n\n一套让 AI 写得更少、质量更高的编程工作流：动手前先弄清问题，做完拿证据验收，需要时让多个 Agent 并行做或互相挑错。包含 60 个子技能，其中 24 个是工程原则，另有 22 套任务流程。\n\n## 怎么用\n\n在输入框选 `/pstack`，后面写你要做的事：\n\n| 输入 | 作用 |\n| --- | --- |\n| `/pstack 导出重试时会写出重复数据，先复现再修好` | 自动挑一套流程来做 |\n| `/pstack how 取消任务是怎么实现的？` | 讲清一个子系统怎么运作 |\n| `/pstack why 这里为什么这样写？` | 从提交和 PR 记录里找原因 |\n| `/pstack architect 设计这个模块` | 写代码前先定好接口和类型 |\n| `/pstack interrogate 审一下这个分支` | 让几个 Agent 来挑错，只留能复现的问题 |\n| `/pstack unslop 改一下这段文字` | 去掉 AI 味 |\n| `/pstack poteto-help 我该用哪个？` | 问路 |\n\n只有你点名时才会启用，平时不影响普通对话。\n\n## 使用前要知道\n\n- **比较费额度**：它喜欢同时开多个子 Agent。小改动不必用它。\n- **对外操作仍要你同意**：上游默认自主推进。这个移植在入口页写明，推送、开或合并 PR、发消息、部署、删数据，都要你在任务里要求过。这是给模型的说明，不是强制的权限限制。\n- **子技能正文是英文**，按 Cursor 编写，由入口页对应到 Hana 的工具。Cursor 自动化、Bugbot 设置、Grok Bot 页面等功能在 Hana 里用不了。\n- **少数子技能会运行脚本或联网**：盯 PR 的脚本需要 `bun` 和 `gh`，首次运行会装 npm 依赖；`statechart` 首次运行会用 mise 下载 TLC、Java 或 Lean。\n- 还没有在 Hana 里完整跑过每一套流程。\n\n## 改了什么\n\n只新增了 `pstack/SKILL.md` 入口页，包内其余文件与上游逐字节相同。\n\n- 上游版本：0.15.51，[`cursor/plugins@dc596cc`](https://github.com/cursor/plugins/tree/dc596cc050ee187d0a3d67360e764e4c8238f543/pstack)\n- 没有带上：`automations/`（仅 Cursor 可用）、`assets/`、Cursor 插件清单、`skills/statechart/scripts/test/`（4 MB 测试数据）。上游文档里指向它们的链接会失效。\n\n---\n\n**English.** An unofficial [HanaAgent](https://github.com/liliMozi/openhanako) port of [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, packaged as one skill. Not affiliated with or endorsed by Lauren Tan, Cursor, or xAI. Type `/pstack` followed by your task, or `/pstack <sub-skill>`. Apart from the entry page, all packaged files are byte-identical to upstream 0.15.51. MIT licensed."
+    },
+    {
+      "kind": "app",
+      "id": "yihui-atlas",
+      "tag": "v3.0.0",
+      "sha256": "44923bac55a76a2b7dd3221dddd337361b51e82fc49a682c789cbbbc3270e123",
+      "readme": "# 意会图鉴\n\n只可意会，现在也能言传。\n\n136 个术语可按名称或大白话搜索，配参考图与互动演示。基础词条先给生活中的解释，再展开专业定义。"
     }
   ]
 }
