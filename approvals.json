@@ -1005,10 +1005,10 @@
     },
     {
       "kind": "app",
-      "id": "vibe-glossary",
-      "tag": "v2.0.2",
-      "sha256": "bab86a1cad69e2de7e0ae675b1d7791fd98912d0ec3c7ba21151722f7d55406f",
-      "readme": "# Vibe 术语图鉴（Vibe Glossary）\n\n一个词，顶一段话。面向视觉创作、动效镜头、声音设计、建筑空间、软件工程与 AI 协作的离线交互式专业术语图鉴（Hana v2 App，`manifestVersion: 2`）。\n\n## 核心特性\n\n- **136 个高密度专业术语**：覆盖 10 大领域——动效节奏（15）、镜头与剪辑（15）、光线（13）、构图与景深（10）、排版与风格（10）、写代码（20）、做产品（9）、跟 AI 协作（20）、声音与配乐（12）、建筑与空间（12），并支持用户自定义私有词条。\n- **124 张离线高清参考图 + 136 个 60fps 交互式实时演示**：全库每个词条均配备与参考图及「看点」1:1 对齐的 60fps Canvas 实时演示（支持悬停/拖动交互），可在详情抽屉中一键切换「参考图 / 实时动效」。\n- **大白话反查 + 选词篮直发改写**：不会专业术语时直接搜大白话别名，挑词加入选词篮，一键复制提示词或直接发给小花按专业词与隐性规范改写需求。\n- **Agent 只读检索工具**：向模型暴露只读工具 `match_vibe_terms`，按需激活、零常驻占用。\n- **100% 纯离线、零外网请求**：所有词库、参考图与实时演示引擎均内置打包，不声明任何 `allowedHosts`，无外部服务调用，无遥测上报。\n\n## 权限与外部服务说明\n\n| 声明能力 | 用途说明 |\n| --- | --- |\n| `app/tools.expose-to-model` | 注册只读工具 `match_vibe_terms`（`readOnly: true`），供 Agent 按大白话检索本地词库与 Prompt 模板 |\n| `app/session.start-turn` | 支持在选词篮中点击「发给小花改写」时，把选中的专业术语与用户补充说明直接发送到当前对话 |\n| `app/ui.clipboard-write` | 支持点击「复制术语」「复制 Prompt」「复制提示词」「复制口令」写入系统剪贴板 |\n\n- **外部网络服务**：无（纯离线运行，未声明 `network.allowedHosts`）。\n- **子进程 / 文件系统越界**：无（仅读取包内 `data/*.json` 并通过官方 `sdk.storage.global` 保存用户收藏与私有词条）。\n\n## 第三方许可与素材归属\n\n- 随包附带的 Hana App SDK 第三方许可声明位于 `sdk/THIRD_PARTY_NOTICES.txt` 与 `ui/assets/THIRD_PARTY_NOTICES.txt`。\n- 内置参考图的作者、出处与许可信息（包括 Public Domain、CC 许可及官方文档教学截图等）均完整记录在 `data/terms.json` 与 `data/extended_terms.json` 各词条的 `ref` 元数据中。\n"
+      "id": "yihui-atlas",
+      "tag": "v3.0.0",
+      "sha256": "44923bac55a76a2b7dd3221dddd337361b51e82fc49a682c789cbbbc3270e123",
+      "readme": "# 意会图鉴\n\n只可意会，现在也能言传。\n\n136 个术语可按名称或大白话搜索，配参考图与互动演示。基础词条先给生活中的解释，再展开专业定义。"
     }
   ]
 }

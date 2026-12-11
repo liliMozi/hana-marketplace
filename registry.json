@@ -867,8 +867,8 @@
     },
     {
       "kind": "app",
-      "id": "vibe-glossary",
-      "repository": "X-J-S-C/hana-vibe-glossary",
+      "id": "yihui-atlas",
+      "repository": "X-J-S-C/yihui-atlas",
       "publisher": "X-J-S-C"
     }
   ]
