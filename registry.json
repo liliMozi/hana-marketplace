@@ -864,6 +864,12 @@
       "id": "pstack",
       "repository": "liliMozi/pstack-hana",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "yihui-atlas",
+      "repository": "X-J-S-C/yihui-atlas",
+      "publisher": "X-J-S-C"
     }
   ]
 }
