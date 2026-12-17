@@ -864,6 +864,12 @@
       "id": "pstack",
       "repository": "liliMozi/pstack-hana",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "hana-math",
+      "repository": "Autinight/hana-math",
+      "publisher": "Autinight"
     }
   ]
 }
