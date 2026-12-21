@@ -866,6 +866,12 @@
       "publisher": "liliMozi"
     },
     {
+      "kind": "skill",
+      "id": "pathfinder",
+      "repository": "liliMozi/pathfinder",
+      "publisher": "liliMozi"
+    },
+    {
       "kind": "app",
       "id": "hana-math",
       "repository": "Autinight/hana-math",
