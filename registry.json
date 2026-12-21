@@ -870,6 +870,12 @@
       "id": "pathfinder",
       "repository": "liliMozi/pathfinder",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "video-digest-app",
+      "repository": "Mo1ssanite/hanako-video-digest",
+      "publisher": "Mo1ssanite"
     }
   ]
 }
