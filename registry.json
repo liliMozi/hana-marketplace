@@ -870,6 +870,12 @@
       "id": "hana-advisor-mode",
       "repository": "139zbc/hana-advisor-mode",
       "publisher": "139zbc"
+    },
+    {
+      "kind": "skill",
+      "id": "pathfinder",
+      "repository": "liliMozi/pathfinder",
+      "publisher": "liliMozi"
     }
   ]
 }
