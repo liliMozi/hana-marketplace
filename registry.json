@@ -870,6 +870,12 @@
       "id": "pathfinder",
       "repository": "liliMozi/pathfinder",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "excerpt",
+      "repository": "headdshawnta-dot/hana-app-excerpt",
+      "publisher": "Allan"
     }
   ]
 }
