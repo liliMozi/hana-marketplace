@@ -870,6 +870,12 @@
       "id": "pathfinder",
       "repository": "liliMozi/pathfinder",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "island-atelier",
+      "repository": "moononnn/hanako-xiaozhuangxia",
+      "publisher": "moononnn"
     }
   ]
 }
