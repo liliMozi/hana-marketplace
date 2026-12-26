@@ -870,6 +870,12 @@
       "id": "pathfinder",
       "repository": "liliMozi/pathfinder",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "hanako-usage-dashboard",
+      "repository": "hshenhao97-debug/hanako-usage-dashboard",
+      "publisher": "SHON"
     }
   ]
 }
