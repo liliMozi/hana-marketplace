@@ -3,6 +3,13 @@
   "approvals": [
     {
       "kind": "app",
+      "id": "voice-input",
+      "tag": "v0.1.6",
+      "sha256": "533d42857c538b5df8a382d7d7f475916795da2758fcfeda12128fd3cb39fc6c",
+      "readme": "# 语音输入\n\n在 Hana 里点麦克风，边说边看文字。支持原生流式听写、通话识别和 16 位 PCM WAV 文件分段转写。需要 Hana 1.6.83-beta 或更高版本。\n\n## 首次使用\n\n打开扩展卡片，阅读「语音与隐私」并确认是否同意，再到语音识别设置中选择「语音输入 · 豆包输入法（非官方）」下的流式听写。默认本机 HTTP 代理端口为 7890；没有代理请清空端口并保存。\n\n## 隐私与权限\n\n使用非官方联网接口，非离线识别。设备注册信息发送至 log.snssdk.com 或 log-klink.zijieapi.com，音频发送至 frontier-audio-ime-ws.doubao.com。扩展申请媒体提供、受管运行时执行、原生运行和联网权限。授权后随扩展加载预热本机识别服务，预热不开麦，不上传音频；撤回同意会停止服务。\n\n新版不再注入宿主脚本、安装旧供应商或下载本地模型。升级前请备份设置。"
+    },
+    {
+      "kind": "app",
       "id": "answer-choice",
       "tag": "v0.1.6",
       "sha256": "d3c355fdbfad101fce7b19bf26a15482364edd8d392955d4187d5c48bdb9d5bd",
