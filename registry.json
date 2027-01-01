@@ -870,6 +870,12 @@
       "id": "pathfinder",
       "repository": "liliMozi/pathfinder",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "session-group-chat",
+      "repository": "user-Jjjj/session-group-chat",
+      "publisher": "若玉"
     }
   ]
 }
