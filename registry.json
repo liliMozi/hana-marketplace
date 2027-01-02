@@ -2,6 +2,12 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "kind": "app",
+      "id": "voice-input",
+      "repository": "hayou2002/hana-voice-input",
+      "publisher": "hayou2002"
+    },
+    {
       "kind": "recipe",
       "id": "hana-coder",
       "repository": "liliMozi/hana-coder",
