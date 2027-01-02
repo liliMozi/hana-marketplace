@@ -870,6 +870,12 @@
       "id": "pathfinder",
       "repository": "liliMozi/pathfinder",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "magpie-media",
+      "repository": "hayou2002/hana-magpie-media",
+      "publisher": "hayou2002"
     }
   ]
 }
