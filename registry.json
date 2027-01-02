@@ -870,6 +870,12 @@
       "id": "pathfinder",
       "repository": "liliMozi/pathfinder",
       "publisher": "liliMozi"
+    },
+    {
+      "kind": "app",
+      "id": "hana-timetable",
+      "repository": "shumeng07/hana-timetable",
+      "publisher": "倏梦"
     }
   ]
 }
